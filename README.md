@@ -316,17 +316,16 @@ Decision         Meaning
 🟡 REVIEW       Suspicious transaction requiring investigation
 🔴 BLOCK        Extremely high-risk transaction
 
-📸 Dashboard Screenshots
+## 📸 Project Screenshots
 
-Add screenshots of the following sections here:
-Transaction Analysis
-screenshots/transaction_analysis.png
+### Transaction Risk Analysis
+![Transaction Risk Analysis](screenshots/transaction_analysis.png)
 
-Fraud Analytics
-screenshots/fraud_analytics.png
+### Fraud Analytics Dashboard
+![Fraud Analytics](screenshots/fraud_analytics.png)
 
-Transaction Investigation
-screenshots/investigation.png
+### Transaction Investigation
+![Transaction Investigation](screenshots/investigation.png)
 
 🎓 Skills Demonstrated
 
