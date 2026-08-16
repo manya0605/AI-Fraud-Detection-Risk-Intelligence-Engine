@@ -1,0 +1,86 @@
+{
+  "status": "analysis_complete",
+  "transaction_id": 999999,
+  "customer_id": 3312,
+  "terminal_id": 3224,
+  "amount": 50000,
+  "fraud_probability": 0.6324,
+  "fraud_probability_percent": 63.24,
+  "risk_score": 69,
+  "severity": "HIGH",
+  "decision": "REVIEW",
+  "reasons": [
+    "Behavioral transaction patterns indicate elevated risk",
+    "Suspicious transaction sequence detected",
+    "Location intelligence indicates suspicious geographic behavior"
+  ],
+  "sequence_analysis": {
+    "risk_score": 60,
+    "pattern": "SUSPICIOUS_SEQUENCE",
+    "alert": true,
+    "recent_average_amount": 32.5,
+    "current_amount_ratio": 1538.65,
+    "reasons": [
+      "Transaction amount is more than 10x the recent customer average",
+      "Current transaction is significantly higher than recent maximum"
+    ]
+  },
+  "device_risk": {
+    "device_id": "DEV-03313",
+    "risk_score": 0,
+    "status": "TRUSTED",
+    "unique_customers": 1,
+    "total_transactions": 92,
+    "fraud_transactions": 0,
+    "fraud_rate": 0,
+    "new_device_for_customer": false,
+    "reasons": [
+      "No significant device risk indicators detected"
+    ]
+  },
+  "location_risk": {
+    "risk_score": 90,
+    "status": "CRITICAL",
+    "distance_km": 1739.8,
+    "time_difference_minutes": 8,
+    "required_speed_kmh": 13048.52,
+    "impossible_travel": true,
+    "reasons": [
+      "Impossible travel detected between consecutive transactions",
+      "Large location change occurred within a short time window"
+    ]
+  },
+  "unified_risk_intelligence": {
+    "final_score": 69,
+    "severity": "HIGH",
+    "decision": "REVIEW",
+    "risk_contributors": {
+      "machine_learning": 63.24,
+      "behavioral": 97,
+      "sequence": 60,
+      "device": 0,
+      "location": 90
+    },
+    "top_risk_signals": [
+      {
+        "signal": "behavioral",
+        "score": 97
+      },
+      {
+        "signal": "location",
+        "score": 90
+      },
+      {
+        "signal": "machine_learning",
+        "score": 63.24
+      }
+    ],
+    "explanation": [
+      "Behavioral transaction patterns indicate elevated risk",
+      "Suspicious transaction sequence detected",
+      "Location intelligence indicates suspicious geographic behavior"
+    ]
+  },
+  "model": "Random Forest",
+  "risk_engine": "Unified ML + Behavioral + Sequence + Device + Location Intelligence"
+}
